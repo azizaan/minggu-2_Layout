@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#121212">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="Jadwal Kuliah"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="80dp"/>
+
+    <!-- Jadwal Senin -->
+    <TextView
+        android:id="@+id/jadwal_senin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title"
+        android:layout_marginTop="40dp"
+        android:layout_centerHorizontal="true"
+        android:text="Senin: Pemrograman Mobile"
+        android:textColor="#BB86FC"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Jadwal Selasa -->
+    <TextView
+        android:id="@+id/jadwal_selasa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/jadwal_senin"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="Selasa: Basis Data"
+        android:textColor="#03DAC5"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Info detail -->
+    <TextView
+        android:id="@+id/info_detail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/jadwal_selasa"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:text="Detail mata kuliah akan ditampilkan di sini."
+        android:textColor="#B0BEC5"
+        android:textSize="15sp" />
+
+    <!-- Tombol kembali -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/info_detail"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#BB86FC"
+        android:text="Kembali"
+        android:textColor="#FFFFFF"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp" />
+
+</RelativeLayout>
